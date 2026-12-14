@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 158" width="900" height="158" role="img" aria-labelledby="title desc">
+  <title id="title">An example lunch walk from campus to Song’s Lamian</title>
+  <desc id="desc">Starting at DC / MC with 15 minutes to walk, the sample pick is an estimated 9 minutes away at about 15 Canadian dollars per person. This is a diagram, not a route map.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2=".22">
+      <stop stop-color="#FFF8E8"/>
+      <stop offset="1" stop-color="#FFE6A1"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.15" fill="#B58532" opacity=".21"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="156" rx="26" fill="url(#paper)" stroke="#DCA54D" stroke-width="2"/>
+  <rect x="240" y="10" width="416" height="138" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1F2836">
+    <g font-size="15" font-weight="700" letter-spacing="2" fill="#84550F">
+      <text x="34" y="45">FROM CAMPUS</text>
+      <text x="866" y="45" text-anchor="end">LUNCH PICK</text>
+    </g>
+    <g font-size="28" font-weight="700">
+      <text x="33" y="86">DC / MC</text>
+      <text x="867" y="86" text-anchor="end">Song’s Lamian</text>
+    </g>
+    <g font-size="19" font-weight="500" fill="#534126">
+      <text x="34" y="121">15 min walk limit</text>
+      <text x="866" y="121" text-anchor="end">Est. $15 CAD each</text>
+    </g>
+    <g fill="none" stroke="#93590C" stroke-linecap="round">
+      <path d="M225 81 C280 81 290 129 350 123 S428 46 497 46 S555 114 583 86" stroke-dasharray="4 9" stroke-width="3"/>
+      <circle cx="225" cy="81" r="12" fill="#FFF9EE" stroke-width="3"/>
+      <circle cx="225" cy="81" r="4" fill="#93590C"/>
+    </g>
+    <path d="M585 92 C583 87 566 71 566 57 A19 19 0 1 1 604 57 C604 71 587 87 585 92Z" fill="#1F2836"/>
+    <circle cx="585" cy="57" r="7" fill="#FFD361"/>
+    <rect x="363" y="57" width="145" height="44" rx="22" fill="#1F2836"/>
+    <text x="435.5" y="86" font-size="20" font-weight="700" text-anchor="middle" fill="#FFE398">9 min walk</text>
+  </g>
+</svg>
